@@ -1,0 +1,9 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+# Your own signing values (Team ID, bundle ID)
+Config/Local.xcconfig
+# Certificates for the mock TVs
+*.pem

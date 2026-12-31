@@ -1,0 +1,9 @@
+// Signing settings for running the app on your own iPhone.
+//
+// Don't put your values here. Copy Local.example.xcconfig to Local.xcconfig (ignored by git)
+// and set your own Team ID and a unique bundle identifier there.
+
+DEVELOPMENT_TEAM =
+PRODUCT_BUNDLE_IDENTIFIER = com.example.tvremote
+
+#include? "Local.xcconfig"

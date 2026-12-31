@@ -1,0 +1,10 @@
+// Copy this file to Local.xcconfig in the same folder and fill in your values.
+// Local.xcconfig is ignored by git, so your Team ID never ends up in the repository.
+
+// Your Team ID: Xcode → Settings → Accounts → your Apple ID → the team ("Personal Team" works).
+// Tip: pick the team once in Signing & Capabilities, copy the ID shown in the
+// DEVELOPMENT_TEAM build setting, then remove it there again.
+DEVELOPMENT_TEAM = ABCDE12345
+
+// Must be unique across Apple, e.g. reverse domain plus something random.
+PRODUCT_BUNDLE_IDENTIFIER = com.yourname.tvremote
