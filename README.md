@@ -56,3 +56,16 @@ With a free Apple ID the app expires after 7 days. Just press **Run** in Xcode a
 ## Not supported
 
 Samsung TVs before 2016 and LG NetCast TVs (before 2014).
+
+## Disclaimer
+
+This is an independent project. It is not affiliated with, endorsed by or sponsored by Samsung or LG.
+Samsung, Tizen, LG and webOS are trademarks of their respective owners.
+
+## Credits
+
+LG webOS protocol details and the public pairing manifest are taken from [aiowebostv](https://github.com/home-assistant-libs/aiowebostv) (Home Assistant).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
