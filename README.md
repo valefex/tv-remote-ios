@@ -47,6 +47,12 @@ With a free Apple ID the app expires after 7 days. Just press **Run** in Xcode a
 - Self-signed TV certificates are accepted for private IP addresses only.
 - Strings live in `TVRemote/Localizable.xcstrings` (English source, German translation).
 
+## Development
+
+- `Tools/mock-tv/`: mock Samsung and LG TVs (Python) to test the app in the Simulator without a real TV. See its README.
+- `Tools/make_icon.swift`: draws the app icon.
+- New UI text: write it in English in the code; Xcode adds it to `Localizable.xcstrings`, where you add the German translation.
+
 ## Not supported
 
 Samsung TVs before 2016 and LG NetCast TVs (before 2014).
